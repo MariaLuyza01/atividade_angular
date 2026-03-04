@@ -1,0 +1,60 @@
+.topo-pagina {
+  background: linear-gradient(135deg, #ad1457 0%, #ec407a 100%);
+  padding: 30px 20px;
+  margin: -20px -20px 40px -20px;
+  box-shadow: 0 4px 12px rgba(173, 20, 87, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.topo-pagina h2 {
+  color: white !important; 
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 350px); /* largura fixa */
+  gap: 30px;
+  justify-content: center; /* centraliza os cards */
+}
+
+li {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 20px rgba(136, 14, 79, 0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #f8bbd0;
+}
+
+li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(136, 14, 79, 0.1);
+}
+
+button {
+  background: linear-gradient(135deg, #ff4081 0%, #ec407a 100%);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  width: 100%;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(236, 64, 122, 0.3);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 6px 15px rgba(236, 64, 122, 0.4);
+}

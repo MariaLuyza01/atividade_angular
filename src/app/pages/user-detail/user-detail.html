@@ -1,0 +1,21 @@
+<!--so vai mostrar tudo isso se existir um usuario -->
+<div class="container-detalhes" *ngIf="usuario"> 
+  <div class="card-detalhe">
+    
+    <header class="topo-pagina">
+      <h2>Perfil do Usuário</h2>
+    </header>
+
+      <p><strong>Nome:</strong> {{ usuario.name }}</p>
+      <p><strong>Email:</strong> {{ usuario.email }}</p>
+      <p><strong>Telefone:</strong> {{ usuario.phone }}</p>
+      <p><strong>Empresa:</strong> {{ usuario.company.name }}</p>
+      <p><strong>Cidade:</strong> {{ usuario.address.city }}</p>
+      <p><strong>Website:</strong> {{ usuario.website }}</p>
+
+    <button class="btn-voltar" routerLink="/users">
+      Voltar para a Lista
+    </button>
+
+  </div>
+</div>

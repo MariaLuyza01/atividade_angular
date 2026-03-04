@@ -1,0 +1,21 @@
+<header class="topo-pagina">
+  <h2>Lista de Usuários</h2>
+</header>
+
+<div *ngIf="erro">
+  Erro ao carregar usuários.
+</div>
+
+<ul *ngIf="!carregando && !erro">
+  <li *ngFor="let user of usuarios">
+    <p><strong>Nome:</strong> {{ user.name }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Cidade:</strong> {{ user.address.city }}</p>
+
+    <button [routerLink]="['/users', user.id]">
+      Ver detalhes
+    </button>
+
+    <hr>
+  </li>
+</ul>

@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Poppins', sans-serif; 
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  color: #4a4a4a;
+}
+
+h2 {
+  color: #880e4f;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
